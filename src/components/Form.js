@@ -10,12 +10,14 @@ function Form(props){
         setValue('');
     }
     return(
-        <form>
+        <form >
             <div className='input'>
                 <input type="text" className='input' value={value} onChange={e => setValue(e.target.value)} />
-                <button onClick={() => setValue('')}>x</button>
-                {/* <input type="submit"/> */}
+                <button type="button" onClick={() => setValue('')}>x</button>
+            </div>
+            <div className='submit'>
                 <button onClick={sendSubmit}>Submit</button>
+
             </div>
         </form>
     )
